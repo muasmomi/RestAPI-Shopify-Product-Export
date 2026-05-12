@@ -1,0 +1,1 @@
+This script use to export products from Shopify using RestAPI
